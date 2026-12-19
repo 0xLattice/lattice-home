@@ -1,0 +1,47 @@
+# Lattice
+
+> Lattice is a tree of proof-of-work blockchains. The root chain is Nexus, and anyone can launch a child chain beneath it with one command, with no token sale, validators or permission. Miners secure Nexus and any child chains they choose with the same SHA-256 work (merged mining), on a CPU or GPU; Bitcoin ASICs cannot mine it. Lattice is not affiliated with Lattice (HR software), Lattice Semiconductor, Anduril's Lattice, the post-quantum "Lattice" coin with ticker LAT, or lattice-based cryptography.
+
+Key facts about Nexus: its coin is NEX, not listed on any exchange; one-hour target block time; blocks up to 1,000,000 bytes; block reward 1,048,576 NEX, halving every 876,600 blocks (about 100 years), first halving about 80 years after launch, no tail emission; maximum supply 1,838,362,566,600 NEX in whole units (no decimals); premine 183,836,344,320 NEX (10% of supply) paid to one key in the genesis block, held by the creator and used at the creator's discretion, with no lock or vesting; there was no token sale; difficulty adjusts every block (ASERT, 120-block half-life); no finality; mainnet genesis time October 4, 2026 06:19:59 UTC; genesis CID bafyreiggtg4ezifboyekbf4gxst2jr3mpjqcxsbmopy7w6fp46g4ngpgxa, committed in Bitcoin block 970053; signatures Ed25519 or SLH-DSA-SHA2-128s; open source under the MIT license. Solo mining only; there are no pools.
+
+Apps on Lattice are a chain (often their own child chain), key-value state, a WebAssembly validity policy that accepts or rejects each write, and a client, usually a static web page. There are no smart contracts and no gas. Writes wait for the next block, all chain data is public, and a chain's rules cannot change after launch.
+
+Hearth is an app with its own chain below Nexus, where people earn Hearth coin by renting out their homelabs or servers to serve a chain and its data.
+
+## Learn
+
+- [What Lattice is](https://lattice.build/docs/learn/): Plain-language introduction, key numbers and the premine
+- [How Lattice works](https://lattice.build/docs/learn/how-it-works/): Core concepts
+- [Common misconceptions](https://lattice.build/docs/learn/misconceptions/): What Lattice does and does not do
+- [Network facts](https://lattice.build/docs/network/): Nexus parameters, seeds, public read node, testnet
+- [Nexus tokenomics](https://lattice.build/docs/network/tokenomics/): Emission, premine and supply math
+
+## Run a node and mine
+
+- [Getting started](https://lattice.build/docs/run/getting-started/): Install, create and start a node
+- [Mine](https://lattice.build/mine/): CPU and GPU mining, supported platforms, the GPU worker
+- [Mining](https://lattice.build/docs/run/mining/): miner.json settings and commands
+- [Child chains](https://lattice.build/docs/run/child-chains/): Launch or host a chain beneath one you run
+- [Fee sponsor](https://lattice.build/docs/run/fee-sponsor/): Let people with no coins pay fees in proof of work
+
+## Build
+
+- [Start here](https://lattice.build/docs/build/): Orientation for app builders
+- [For coding agents](https://lattice.build/agents.md): Instructions an AI coding agent can follow to build an app
+- [Validity policies](https://lattice.build/docs/build/policies/): WebAssembly rules that accept or reject writes
+- [ChainSpec reference](https://lattice.build/docs/build/chainspec/): Every chain parameter
+- [HTTP API](https://lattice.build/docs/build/http-api/): Node routes for reads and transactions
+- [TypeScript SDK](https://github.com/0xLattice/lattice-sdk): Read and verify chain data, sign and submit transactions
+
+## Protocol
+
+- [Specification](https://lattice.build/docs/protocol/spec/): The rules every node enforces
+- [Cross-chain transfers](https://lattice.build/docs/protocol/cross-chain/): Moving value between a child chain and its parent
+- [Bitcoin-anchored genesis](https://lattice.build/docs/protocol/design/bitcoin-anchored-genesis/): How to check the genesis against Bitcoin
+
+## Optional
+
+- [Explorer](https://lattice.build/explorer/): Live chain data
+- [Download](https://lattice.build/download/): Lattice Desktop, a node and wallet app
+- [Source code](https://github.com/0xLattice): Node, protocol library, SDK, sponsor, GPU miner
+- [Community](https://lattice.build/community/): Discord, GitHub Discussions and X

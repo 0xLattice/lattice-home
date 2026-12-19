@@ -43,6 +43,25 @@ and that work counts on Nexus and on every child chain the miner chose to
 include. A miner can secure a new chain without taking computing power away
 from the others.
 
+## Nexus in numbers
+
+Nexus has its own coin, **NEX**. Every child chain has a coin of its own.
+
+| | |
+|---|---|
+| Block time | About one hour |
+| Block size | Up to 1,000,000 bytes |
+| Block reward | 1,048,576 NEX, halving every 876,600 blocks (about 100 years). The first halving comes about 80 years after launch. |
+| Maximum supply | 1,838,362,566,600 NEX, in whole units with no decimals. The reward reaches zero; there is no tail emission. |
+| Premine | 183,836,344,320 NEX, 10% of the supply, paid to one key in the first block. The creator holds it and decides how it is used. It has no lock or vesting schedule. |
+| Token sale | None. |
+| Launch | The first block is dated 4 October 2026. Its ID is committed in Bitcoin block 970053, so anyone can check the chain was not restarted ([how](/docs/protocol/design/bitcoin-anchored-genesis/)). |
+| Mining | SHA-256 proof-of-work on a CPU or a GPU. Bitcoin ASICs cannot mine it, because the block format differs from Bitcoin's. Mining is solo; there are no pools yet. See [Mine](/mine/). |
+| Exchanges | NEX is not listed on any exchange. |
+
+The full figures are in [Network facts](/docs/network/) and
+[Nexus tokenomics](/docs/network/tokenomics/).
+
 ## What you can do with it
 
 | You are | You can |
@@ -51,6 +70,10 @@ from the others.
 | A developer | Build an app that stores its data on a chain and lets users sign their own writes. See [Build](/docs/build/). |
 | An operator | Run a node, mine, or launch a chain of your own. See [Run](/docs/run/). |
 | A researcher or implementer | Read the rules every node enforces. See [Protocol](/docs/protocol/). |
+
+Hearth is one app built this way. It has its own chain below Nexus, and
+people earn Hearth coin by renting out their homelabs or servers to serve a
+chain and its data.
 
 ## What Lattice does not do
 
@@ -68,6 +91,12 @@ saves surprises.
   launched. To change them, launch a new chain.
 - **No smart contracts.** A chain can run a small program that accepts or
   rejects each write, but that program cannot hold coins or act on its own.
+
+## Other things called Lattice
+
+This Lattice is not affiliated with Lattice the HR software, Lattice
+Semiconductor, Anduril's Lattice, or the post-quantum coin also called
+Lattice (ticker LAT).
 
 ## Read next
 
