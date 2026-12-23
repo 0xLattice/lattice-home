@@ -45,19 +45,19 @@ from the others.
 
 ## Nexus in numbers
 
-Nexus has its own coin, **NEX**. Every child chain has a coin of its own.
+Nexus has its own coin, **NX**. Every child chain has a coin of its own.
 
 | | |
 |---|---|
 | Block time | About one hour |
 | Block size | Up to 1,000,000 bytes |
-| Block reward | 1,048,576 NEX, halving every 876,600 blocks (about 100 years). The first halving comes about 80 years after launch. |
-| Maximum supply | 1,838,362,566,600 NEX, in whole units with no decimals. The reward reaches zero; there is no tail emission. |
-| Premine | 183,836,344,320 NEX, 10% of the supply, paid to one key in the first block. The creator holds it and decides how it is used. It has no lock or vesting schedule. |
+| Block reward | 1,048,576 NX, halving every 876,600 blocks (about 100 years). The first halving comes about 80 years after launch. |
+| Maximum supply | 1,838,362,566,600 NX, in whole units with no decimals. The reward reaches zero; there is no tail emission. |
+| Premine | 183,836,344,320 NX, 10% of the supply, paid to one key in the first block. The creator holds it and decides how it is used. It has no lock or vesting schedule. |
 | Token sale | None. |
 | Launch | The first block is dated 4 October 2026. Its ID is committed in Bitcoin block 970053, so anyone can check the chain was not restarted ([how](/docs/protocol/design/bitcoin-anchored-genesis/)). |
 | Mining | SHA-256 proof-of-work on a CPU or a GPU. Bitcoin ASICs cannot mine it, because the block format differs from Bitcoin's. Mining is solo; there are no pools yet. See [Mine](/mine/). |
-| Exchanges | NEX is not listed on any exchange. |
+| Exchanges | NX is not listed on any exchange. |
 
 The full figures are in [Network facts](/docs/network/) and
 [Nexus tokenomics](/docs/network/tokenomics/).
