@@ -125,6 +125,7 @@ ol.steps > li { counter-increment: step; max-width: none; display: grid;
 ol.steps > li::before { content: counter(step); font: 600 var(--fs-17) var(--mono); color: var(--ink-mute); }
 ol.steps p { font-size: var(--fs-15); margin-bottom: 0; }
 ol.steps figure.term { margin-top: var(--s-3); }
+ol.steps figure.term + p { margin-top: var(--s-2); }
 
 .inline-links { list-style: none; padding: 0; margin: var(--s-4) 0 0; display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-4); }
 .inline-links li { margin: 0; font-size: var(--fs-15); }
@@ -246,29 +247,35 @@ export PATH="$HOME/.lattice/bin:$PATH"
 lattice init --root node
 lattice child host Nexus/testnet --root node
 lattice up --root node</code></pre></figure>
+        <p>The node runs in the foreground, so use a second shell for the rest. Wait until <code>lattice status --root node</code> shows <code>height</code> equal to <code>best</code> for both chains. The testnet’s first sync can take an hour.</p>
       </div></li>
       <li><div>
-        <h3>Write your rules</h3>
-        <p>Start from <a href="https://github.com/adalinxx/moniker/tree/main/policy">Moniker’s policy crate</a>.</p>
-      </div></li>
-      <li><div>
-        <h3>Launch the chain</h3>
+        <h3>Launch a chain</h3>
 <figure class="term"><figcaption>launch</figcaption>
-<pre><code>lattice key generate --out ./wallet.json
+<pre><code>export PATH="$HOME/.lattice/bin:$PATH"
+lattice key generate --out ./wallet.json
 lattice child create Nexus/testnet/myapp-7f3c --root node \
-  --spec chain/spec.json --policy-module chain/rules.wasm</code></pre></figure>
+  --reward 1000 --block-time 10000</code></pre></figure>
+        <p>Pick a name nobody else uses in place of <code>myapp-7f3c</code>.</p>
       </div></li>
       <li><div>
         <h3>Mine it</h3>
 <figure class="term"><figcaption>mine</figcaption>
-<pre><code><span class="c"># write node/miner.json:
+<pre><code><span class="c"># write node/miner.json, with the address key generate printed:
 #   { "worker": "cpu", "workers": 2,
-#     "recipients": { "Nexus/testnet/myapp-7f3c": "&lt;address&gt;" } }</span>
-lattice mine start --root node</code></pre></figure>
+#     "recipients": { "Nexus": "&lt;address&gt;",
+#       "Nexus/testnet": "&lt;address&gt;",
+#       "Nexus/testnet/myapp-7f3c": "&lt;address&gt;" } }</span>
+lattice mine start --root node
+lattice status --root node</code></pre></figure>
+      </div></li>
+      <li><div>
+        <h3>Write your rules</h3>
+        <p>Rules are fixed at launch, so a chain with rules is a new chain. Start from <a href="https://github.com/adalinxx/moniker/tree/main/policy">Moniker’s policy crate</a>, which needs Rust with the <code>wasm32-unknown-unknown</code> target, and follow <a href="docs/run/child-chains/#add-rules">Add rules</a>.</p>
       </div></li>
       <li><div>
         <h3>Ship a page</h3>
-        <p>Read with the <a href="https://github.com/0xLattice/lattice-sdk">TypeScript SDK</a>. Write with <code>window.lattice</code>.</p>
+        <p>Read with the <a href="docs/build/getting-started/">TypeScript SDK</a>. Write with <code>window.lattice</code>.</p>
       </div></li>
     </ol>
     <ul class="inline-links">
