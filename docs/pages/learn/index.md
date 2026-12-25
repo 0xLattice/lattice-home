@@ -53,7 +53,7 @@ Nexus has its own coin, **NX**. Every child chain has a coin of its own.
 | Block size | Up to 1,000,000 bytes |
 | Block reward | 1,048,576 NX, halving every 876,600 blocks (about 100 years). The first halving comes about 80 years after launch. |
 | Maximum supply | 1,838,362,566,600 NX, in whole units with no decimals. The reward reaches zero; there is no tail emission. |
-| Premine | 183,836,344,320 NX, 10% of the supply, paid to one key in the first block. The creator holds it and decides how it is used. It has no lock or vesting schedule. |
+| Premine | 183,836,344,320 NX, 10% of the supply, paid to one key in the first block. The creator holds it and decides how it is used. It has no lock or vesting schedule. Since 5 December 2026, every transfer out of it is announced in [Announcements](https://github.com/0xLattice/lattice-node/discussions/categories/announcements), with the amount and what it is for. Before that there was one, of 10,000 NX on 9 October 2026. |
 | Token sale | None. |
 | Launch | The first block is dated 4 October 2026. Its ID is committed in Bitcoin block 970053, so anyone can check the chain was not restarted ([how](/docs/protocol/design/bitcoin-anchored-genesis/)). |
 | Mining | SHA-256 proof-of-work on a CPU or a GPU. Bitcoin ASICs cannot mine it, because the block format differs from Bitcoin's. Mining is solo; there are no pools yet. See [Mine](/mine/). |
