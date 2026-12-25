@@ -10,7 +10,7 @@ page makes no claims about price or future value.
 | Block time | One hour (target) |
 | Block reward | 1,048,576 per block, halving every 876,600 blocks (about 100 years) |
 | Premine | 183,836,344,320, credited in the genesis block: about 10% of supply |
-| Maximum supply | 1,838,362,566,600 |
+| Maximum supply | 1,838,361,518,024 |
 | Difficulty adjustment | Every block (ASERT), with a half-life of 120 blocks, about five days |
 | Block size | At most 1,000,000 bytes |
 | State growth | At most 3,000,000 bytes per block |
