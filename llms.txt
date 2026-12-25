@@ -45,3 +45,4 @@ Hearth is an app with its own chain below Nexus, where people earn Hearth coin b
 - [Download](https://lattice.build/download/): Lattice Desktop, a node and wallet app
 - [Source code](https://github.com/0xLattice): Node, protocol library, SDK, sponsor, GPU miner
 - [Community](https://lattice.build/community/): Discord, GitHub Discussions and X
+- [Comments](https://lattice.build/comments/): leave a comment, stored on Lattice
