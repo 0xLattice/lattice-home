@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#2b1b3d">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comments — Lattice</title>
+<meta name="description" content="Ask a question or say hello. Comments live on the Lattice network, with no account and no coins.">
+<link rel="icon" href="../lattice-mark.svg">
+<style>
+:root {
+  --paper: #fff; --ink: #0a0a0a; --ink-soft: #333; --line: #e6e6e6;
+  --font: ui-monospace, "Berkeley Mono", "JetBrains Mono", SFMono-Regular, Menlo, monospace;
+  --fs-12: .75rem; --fs-14: .875rem; --fs-16: 1rem; --fs-20: 1.25rem; --fs-28: 1.75rem;
+  --lh-body: 1.6; --track-display: .08em;
+  --s-1: 4px; --s-2: 8px; --s-3: 16px; --s-4: 24px; --s-5: 40px; --s-6: 64px;
+  --rule: 1px solid var(--line); --measure: 66ch;
+}
+@media (prefers-color-scheme: dark) { :root { --paper: #0a0a0a; --ink: #ededed; --ink-soft: #bdbdbd; --line: #1c1c1c; } }
+* { box-sizing: border-box; }
+html { font-family: var(--font); font-size: 18px; line-height: var(--lh-body); -webkit-text-size-adjust: 100%; }
+body { margin: 0; padding: 0 var(--s-4); background: var(--paper); color: var(--ink); -webkit-font-smoothing: antialiased; }
+nav, main, footer { max-width: 880px; margin: 0 auto; }
+nav { display: flex; align-items: center; gap: var(--s-3); padding: var(--s-4) 0; font-size: var(--fs-14); }
+nav a { text-decoration: none; }
+.brand { display: inline-flex; align-items: center; gap: var(--s-2); }
+.links { margin-left: auto; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: var(--s-2) var(--s-3); }
+.wordmark, h1, h2, h3 { text-transform: uppercase; letter-spacing: var(--track-display); font-weight: 600; }
+h1 { margin: 0 0 var(--s-3); font-size: var(--fs-28); }
+h2 { margin: 0 0 var(--s-3); font-size: var(--fs-20); }
+h3 { margin: 0 0 var(--s-2); font-size: var(--fs-14); }
+p { max-width: var(--measure); margin: 0 0 var(--s-3); color: var(--ink-soft); }
+a { color: inherit; text-underline-offset: 2px; text-decoration-thickness: 1px; }
+a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.intro { padding: var(--s-6) 0; border-top: var(--rule); }
+.intro p { font-size: var(--fs-20); }
+section { padding: var(--s-5) 0; border-top: var(--rule); }
+.paths { display: grid; grid-template-columns: repeat(2, 1fr); border-top: var(--rule); border-left: var(--rule); }
+.path { min-width: 0; padding: var(--s-4); border-right: var(--rule); border-bottom: var(--rule); text-decoration: none; }
+.path:hover h3 { text-decoration: underline; text-underline-offset: 3px; }
+.path p { margin: 0; font-size: var(--fs-14); }
+.actions { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.btn { display: inline-block; border: var(--rule); padding: var(--s-2) var(--s-3); text-decoration: none; text-transform: uppercase; letter-spacing: var(--track-display); font-size: var(--fs-14); }
+.btn.primary { background: var(--ink); color: var(--paper); }
+.btn:hover { background: var(--ink); color: var(--paper); }
+footer { display: flex; align-items: center; gap: var(--s-3); padding: var(--s-6) 0; border-top: var(--rule); font-size: var(--fs-12); }
+footer .links { margin-left: auto; }
+@media (max-width: 640px) {
+  nav { align-items: flex-start; }
+  nav .links { justify-content: flex-end; flex-wrap: wrap; gap: var(--s-2) var(--s-3); }
+  .paths { grid-template-columns: 1fr; }
+}
+
+/* === bismuth: the palette and type of the home page (index.html) ===
+   Violet ink on lilac paper; oxide teal is the one accent, used only as a
+   fill (the mark's center node, primary buttons, focus, live status). */
+:root {
+  --paper: #f4f2f7; --ink: #2b1b3d; --ink-soft: #43355a; --ink-mute: #685c78; --line: #ddd7e5;
+  --band: #2b1b3d; --band-ink: #efeaf5; --deep: #1f1330; --proof: #2ec4b6;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #1a1026; --ink: #efeaf5; --ink-soft: #cfc5dc; --ink-mute: #a194b3;
+    --line: #3a2b4f; --band: #120a1c; --deep: #0d0715; }
+}
+html { font-family: var(--sans); font-size: 17px; }
+h1, h2, h3 { font-family: var(--font); text-transform: none; letter-spacing: -0.02em; line-height: 1.15; }
+h1 { letter-spacing: -0.035em; }
+.eyebrow { text-transform: none; letter-spacing: 0; }
+.wordmark { font-family: var(--font); letter-spacing: .12em; }
+nav, footer { color: var(--band-ink); border: 0;
+  border-image: linear-gradient(var(--band) 0 0) fill 0 / / 0 100vmax; }
+nav + * , main > :first-child { border-top: 0; }
+.mark .node { fill: currentColor; }
+.mark .proof { fill: var(--proof); }
+a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible, :focus-visible {
+  outline: 2px solid var(--proof); outline-offset: 3px; }
+.btn, button { font-family: var(--font); font-weight: 600; text-transform: none; letter-spacing: 0;
+  border: 1px solid currentColor; border-radius: 4px; }
+.btn:hover, button:hover { background: color-mix(in srgb, currentColor 10%, transparent); color: inherit; }
+.btn.primary, .btn--primary { background: var(--proof); border-color: var(--proof); color: var(--deep); }
+.btn.primary:hover, .btn--primary:hover { background: #4fd6c9; color: var(--deep); }
+pre { background: var(--deep); color: #e6dff0; border: 0; border-radius: 6px; }
+pre .c { opacity: 1; color: #9284a8; }
+:not(pre) > code { border: 0; background: color-mix(in srgb, var(--line) 55%, transparent);
+  padding: 1px 5px; border-radius: 3px; }
+figure.term { border: 0; border-radius: 6px; overflow: hidden; background: var(--deep); color: #e6dff0; }
+figure.term figcaption { border: 0; text-transform: none; letter-spacing: 0; color: #a497b8; padding-bottom: 0; }
+figure.term figcaption::before, figure.term figcaption::after { content: none; }
+figure.term pre { background: none; color: inherit; border-radius: 0; }
+.dot { border-radius: 50%; background: var(--proof); border-color: var(--proof); }
+.dot.down { background: transparent; border-color: var(--ink-mute); }
+#riposte { max-width: var(--measure); --riposte-accent: #14776e; --riposte-on-accent: #fff; }
+@media (prefers-color-scheme: dark) { #riposte { --riposte-accent: #2ec4b6; --riposte-on-accent: #0d0715; } }
+</style>
+</head>
+<body>
+<nav>
+  <a class="brand" href="../" aria-label="Lattice home"><svg class="mark" viewBox="0 0 48 48" width="22" height="22" aria-hidden="true"><g class="node"><circle cx="8" cy="8" r="2.4"/><circle cx="24" cy="8" r="2.4"/><circle cx="40" cy="8" r="2.4"/><circle cx="8" cy="24" r="2.4"/><circle cx="40" cy="24" r="2.4"/><circle cx="8" cy="40" r="2.4"/><circle cx="24" cy="40" r="2.4"/><circle cx="40" cy="40" r="2.4"/></g><circle class="proof" cx="24" cy="24" r="5"/></svg><span class="wordmark">LATTICE</span></a>
+  <span class="links">
+    <a href="../download/">Download</a>
+    <a href="../docs/">Docs</a>
+    <a href="../apps/">Apps</a>
+    <a href="../explorer/">Explorer</a>
+    <a href="../mine/">Mine</a>
+    <a href="../community/">Community</a>
+    <a href="https://github.com/0xLattice">GitHub</a>
+  </span>
+</nav>
+
+<main>
+  <header class="intro">
+    <h1>Say something</h1>
+    <p>Ask a question, share an idea, or just say hello. You don’t need an email, an account, or any coins.</p>
+  </header>
+
+  <section aria-label="Comments">
+    <p>Comments are stored on Lattice’s main network. They’re public and permanent: you can delete yours from this page, but copies stay in the chain’s history.</p>
+    <div id="riposte" data-page="lattice.build/comments"></div>
+    <noscript><p>Comments need JavaScript.</p></noscript>
+  </section>
+
+  <section aria-labelledby="yours">
+    <h2 id="yours">Put this on your own site</h2>
+    <p>The comment box is <a href="https://riposte.page/">Riposte</a>, an app built on Lattice. It takes one script tag and no server.</p>
+    <p>For longer threads, use <a href="https://github.com/0xLattice/lattice-node/discussions">GitHub Discussions</a> or <a href="https://discord.gg/yCt8FEeVbf">Discord</a>. Report security problems <a href="https://github.com/0xLattice/lattice-node/blob/main/SECURITY.md">privately</a>, not here.</p>
+  </section>
+</main>
+
+<footer>
+  <span class="wordmark">LATTICE</span>
+  <span class="links"><a href="../">Home</a><a href="../docs/">Docs</a><a href="../explorer/">Explorer</a><a href="https://x.com/0xLattice">X</a><a href="https://github.com/0xLattice/lattice-node/discussions">Discussions</a></span>
+</footer>
+<script type="module" src="https://riposte.page/riposte.js"></script>
+</body>
+</html>
